@@ -1,0 +1,9 @@
+{
+  "job": "DIG-INTESTINE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:digestive:adult-reference:adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Adult teaching-scale continuous small and large intestinal wall from the pyloric inlet to the anal verge. Includes four duodenal portions, mesenteric jejunoileal loops, a medial ileocecal ostium, blind cecal pole and vermiform appendix, haustrated colon, rectal ampulla with three asymmetric transverse folds and an anal outlet.",
+  "openScope": "The modeled upper inlet and anal outlet are anatomically open. Small-bowel coils are compactly arranged for a teaching plate. Motility and sphincter fixtures demonstrate authored shape changes. Physiological transport, clinical validity, microstructure, perfusion and mesenteric attachment mechanics remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3"
+}

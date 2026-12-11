@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "small_intestine",
+  "tissue_profile": "digestive",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6768,
+      0.4418,
+      0.3896
+    ],
+    "p10_srgb": [
+      0.4627,
+      0.2157,
+      0.1765
+    ],
+    "p90_srgb": [
+      0.8588,
+      0.6588,
+      0.6039
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.4309,
+    "deoxyhemoglobin_fraction": 0.076,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0417,
+    "melanin_lipofuscin_fraction": 0.1131,
+    "water_collagen_scattering_fraction": 0.4828
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

@@ -1,0 +1,908 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3",
+  "handoff_bytes": 208169,
+  "handoff_sha256": "9513829656f4e89afbd72b26911be9e0b65010d5fa6f3ec0815493d0173631d1",
+  "checked_at": "2026-11-30T01:56:57.462035+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\author.py",
+      "bytes": 49784,
+      "sha256": "7ba836ace27321f485582ab78d6446632639855ba1ee587b3b5bdd77c90662b0",
+      "claimed": "7ba836ace27321f485582ab78d6446632639855ba1ee587b3b5bdd77c90662b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0000159-label.log",
+      "bytes": 226,
+      "sha256": "ba5137a7ab318500fdf318566cf64cc2bb64d388879863b421d99aeb14f0a4d9",
+      "claimed": "ba5137a7ab318500fdf318566cf64cc2bb64d388879863b421d99aeb14f0a4d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0000569-label.log",
+      "bytes": 236,
+      "sha256": "ba8888fc976d97241df9723e0620ec6be990358e83bdb16990f98e4b8b2bacd7",
+      "claimed": "ba8888fc976d97241df9723e0620ec6be990358e83bdb16990f98e4b8b2bacd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0001052-label.log",
+      "bytes": 218,
+      "sha256": "08c8665d2c80adab883420f34616352c8a6571be5613a77cfd3c614a076a64cc",
+      "claimed": "08c8665d2c80adab883420f34616352c8a6571be5613a77cfd3c614a076a64cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0001154-label.log",
+      "bytes": 242,
+      "sha256": "5a1ae7b61bf5dffbc5addbec1eec461ea0f74d698368a6de46c984b09c811312",
+      "claimed": "5a1ae7b61bf5dffbc5addbec1eec461ea0f74d698368a6de46c984b09c811312"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0001156-label.log",
+      "bytes": 236,
+      "sha256": "408da558ad77c8e3a10828e70a80b46429e9c116534b7252aeec2782bb605ee8",
+      "claimed": "408da558ad77c8e3a10828e70a80b46429e9c116534b7252aeec2782bb605ee8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0001157-label.log",
+      "bytes": 238,
+      "sha256": "c9d4a30c0c3460086bb7952a456e30bc226bab12bc74d9ed2e7be153298c6da7",
+      "claimed": "c9d4a30c0c3460086bb7952a456e30bc226bab12bc74d9ed2e7be153298c6da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0001158-label.log",
+      "bytes": 238,
+      "sha256": "4c82c5d61220914ff14d87add0f9493ac6d63ed2642815c513a5fa63aef3c62a",
+      "claimed": "4c82c5d61220914ff14d87add0f9493ac6d63ed2642815c513a5fa63aef3c62a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0001159-label.log",
+      "bytes": 232,
+      "sha256": "7ffd46da717ef53dddb886e3410d121961dadf6f8f6a9790d77851bfd4d61eeb",
+      "claimed": "7ffd46da717ef53dddb886e3410d121961dadf6f8f6a9790d77851bfd4d61eeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0001245-label.log",
+      "bytes": 214,
+      "sha256": "4b51d02af5a575ece16e2f1c414ca9bdabf4e86df11a979d6fa897d8ce1307c5",
+      "claimed": "4b51d02af5a575ece16e2f1c414ca9bdabf4e86df11a979d6fa897d8ce1307c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0002114-label.log",
+      "bytes": 222,
+      "sha256": "fc7392db4cbef7f3dca55534302f0a5baf5d78772d57ccf9931269b332efbb2d",
+      "claimed": "fc7392db4cbef7f3dca55534302f0a5baf5d78772d57ccf9931269b332efbb2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0002115-label.log",
+      "bytes": 220,
+      "sha256": "ee3c13b5f648649f7c9c3ada5e67b0ccb3232df6aad7d720a1df51b3f10160e9",
+      "claimed": "ee3c13b5f648649f7c9c3ada5e67b0ccb3232df6aad7d720a1df51b3f10160e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\0002116-label.log",
+      "bytes": 216,
+      "sha256": "1dcb3255979077ae31d8ed404fad68cb604045e7505e0acaedd9bd4685d583d6",
+      "claimed": "1dcb3255979077ae31d8ed404fad68cb604045e7505e0acaedd9bd4685d583d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2-compile.log",
+      "bytes": 1275,
+      "sha256": "2418c04fee8059da41d534ea5e6b2ab597761cf71f1b39e33bac925e180477b7",
+      "claimed": "2418c04fee8059da41d534ea5e6b2ab597761cf71f1b39e33bac925e180477b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2-hasLumen.log",
+      "bytes": 1794,
+      "sha256": "b8f3b48ab7aa6d9980576cbdac79ca681166af14e98a60865d1cfb3f22b7e5dd",
+      "claimed": "b8f3b48ab7aa6d9980576cbdac79ca681166af14e98a60865d1cfb3f22b7e5dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2-hasPart.log",
+      "bytes": 13337,
+      "sha256": "2ce4b823a2b92be08407768749f1e656f09865d910966ccb1612a1c2cd0526d1",
+      "claimed": "2ce4b823a2b92be08407768749f1e656f09865d910966ccb1612a1c2cd0526d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2-hasSection.log",
+      "bytes": 1850,
+      "sha256": "0f6142c4c41871b6974bccd16a6b8f36ee84a5c862810c8d1f09929bbdfe1117",
+      "claimed": "0f6142c4c41871b6974bccd16a6b8f36ee84a5c862810c8d1f09929bbdfe1117"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.hmc",
+      "bytes": 17636196,
+      "sha256": "69bc44ed474022f67ede826a8fe595064db5a41766b609552b8514a11b529de1",
+      "claimed": "69bc44ed474022f67ede826a8fe595064db5a41766b609552b8514a11b529de1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.n3",
+      "bytes": 42363,
+      "sha256": "ac22125e25cf2f78fc4e0a50d4ddae01b0dc1eafa405dd518a86a5daafea956f",
+      "claimed": "ac22125e25cf2f78fc4e0a50d4ddae01b0dc1eafa405dd518a86a5daafea956f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.q42",
+      "bytes": 10187,
+      "sha256": "de337872d4d148437ed289f471e6e72a57f478b3c04b092a746794d63a3f0957",
+      "claimed": "de337872d4d148437ed289f471e6e72a57f478b3c04b092a746794d63a3f0957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\authorship.n3",
+      "bytes": 507,
+      "sha256": "d7a52c431f01edf20c50bd75ce2899df84ebe7d539a0b08b0ceaa722e9b58d1e",
+      "claimed": "d7a52c431f01edf20c50bd75ce2899df84ebe7d539a0b08b0ceaa722e9b58d1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\element-compile.log",
+      "bytes": 819,
+      "sha256": "7b511de132e7059e4e8f1fee1b65c7dc99513e94e0b0b2ca8786a43e3194ceba",
+      "claimed": "7b511de132e7059e4e8f1fee1b65c7dc99513e94e0b0b2ca8786a43e3194ceba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\element-hasLumen.log",
+      "bytes": 1680,
+      "sha256": "0b2568f641cfd033689d619f2a1392d35b078f23185f2f42de9578f22f54c826",
+      "claimed": "0b2568f641cfd033689d619f2a1392d35b078f23185f2f42de9578f22f54c826"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\element-hasPart.log",
+      "bytes": 13223,
+      "sha256": "f989c0d7a5a351b85b450cca32c8052dcba63f63730405ea0a69929c41acec82",
+      "claimed": "f989c0d7a5a351b85b450cca32c8052dcba63f63730405ea0a69929c41acec82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\element-hasSection.log",
+      "bytes": 1736,
+      "sha256": "db28b1303c81b62889f47ee24b03033225f53903237410004880906adb82ba1b",
+      "claimed": "db28b1303c81b62889f47ee24b03033225f53903237410004880906adb82ba1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\element.n3",
+      "bytes": 41506,
+      "sha256": "635d8c29f981c94327c9dfae595dbfeaefb597b74215b4a66e7c70bff9761f0a",
+      "claimed": "635d8c29f981c94327c9dfae595dbfeaefb597b74215b4a66e7c70bff9761f0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\element.q42",
+      "bytes": 9377,
+      "sha256": "16622aa3635937680b20b6446b263c3f2eb961c34889b4f48d33849589bc7d43",
+      "claimed": "16622aa3635937680b20b6446b263c3f2eb961c34889b4f48d33849589bc7d43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\element.shacl.ttl",
+      "bytes": 355,
+      "sha256": "75d7681ac2800eb9773053396d5d9310fa508f65edf9dd1de3b188e7318d7444",
+      "claimed": "75d7681ac2800eb9773053396d5d9310fa508f65edf9dd1de3b188e7318d7444"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\element.shex",
+      "bytes": 211,
+      "sha256": "a6cf4af9c1596ebf8209987d91f6cd2def15170e7df5eecfa1c55131d8816e71",
+      "claimed": "a6cf4af9c1596ebf8209987d91f6cd2def15170e7df5eecfa1c55131d8816e71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.10d",
+      "bytes": 808448,
+      "sha256": "fbc1c1e38df949d856fbf637e0bf46588b776efd72bc02dcdfc1b12e87018e6a",
+      "claimed": "fbc1c1e38df949d856fbf637e0bf46588b776efd72bc02dcdfc1b12e87018e6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.n3",
+      "bytes": 42363,
+      "sha256": "ac22125e25cf2f78fc4e0a50d4ddae01b0dc1eafa405dd518a86a5daafea956f",
+      "claimed": "ac22125e25cf2f78fc4e0a50d4ddae01b0dc1eafa405dd518a86a5daafea956f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.q42",
+      "bytes": 10187,
+      "sha256": "de337872d4d148437ed289f471e6e72a57f478b3c04b092a746794d63a3f0957",
+      "claimed": "de337872d4d148437ed289f471e6e72a57f478b3c04b092a746794d63a3f0957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.sdfb",
+      "bytes": 311104,
+      "sha256": "64f5c1f99f0403f39db3a55b41020ffff77b4cf64a79635a5d340e65553cb7a1",
+      "claimed": "64f5c1f99f0403f39db3a55b41020ffff77b4cf64a79635a5d340e65553cb7a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\anorectal.vibe",
+      "bytes": 2926,
+      "sha256": "85deab49ad4641baeedb7416a7ebcf383d7e0126a902d043aeb0343c6f8fc346",
+      "claimed": "85deab49ad4641baeedb7416a7ebcf383d7e0126a902d043aeb0343c6f8fc346"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\appendix.vibe",
+      "bytes": 2923,
+      "sha256": "c008916f19639c317c3585c02f97fbc44a16f587b6917ac643dbb72ea55ca17c",
+      "claimed": "c008916f19639c317c3585c02f97fbc44a16f587b6917ac643dbb72ea55ca17c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\author.py",
+      "bytes": 49784,
+      "sha256": "7ba836ace27321f485582ab78d6446632639855ba1ee587b3b5bdd77c90662b0",
+      "claimed": "7ba836ace27321f485582ab78d6446632639855ba1ee587b3b5bdd77c90662b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\contraction.vibe",
+      "bytes": 73112,
+      "sha256": "a845042d17b0deda54db259a93248a32ad68b2019cb4fe672c5babf21bab63bf",
+      "claimed": "a845042d17b0deda54db259a93248a32ad68b2019cb4fe672c5babf21bab63bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\large.vibe",
+      "bytes": 2916,
+      "sha256": "4a74df5f80e2662e469e77b5b884a343ddb2ccdd7e79c67bffbd7b01c6a507f7",
+      "claimed": "4a74df5f80e2662e469e77b5b884a343ddb2ccdd7e79c67bffbd7b01c6a507f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\native-sections.vibe",
+      "bytes": 1621,
+      "sha256": "d98f81229cff4598d7c2a5b48c42e46d2865d7966c9cb9b62d1fce5e454a649f",
+      "claimed": "d98f81229cff4598d7c2a5b48c42e46d2865d7966c9cb9b62d1fce5e454a649f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\package.py",
+      "bytes": 22295,
+      "sha256": "64977680870878cf2ecae5adc03cd29434d8dbab0641eee89f7bdc14b65d6de6",
+      "claimed": "64977680870878cf2ecae5adc03cd29434d8dbab0641eee89f7bdc14b65d6de6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\shape.cjs",
+      "bytes": 13237,
+      "sha256": "c88a51bd920e660e462391dd7a63f1853d2e80f275b3e741136af4d3ae2f896c",
+      "claimed": "c88a51bd920e660e462391dd7a63f1853d2e80f275b3e741136af4d3ae2f896c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\small.vibe",
+      "bytes": 2918,
+      "sha256": "871a691b7f7348eac76681042bd98fcc56576fd310b482d7358303ffd6029045",
+      "claimed": "871a691b7f7348eac76681042bd98fcc56576fd310b482d7358303ffd6029045"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authoring\\whole.vibe",
+      "bytes": 13140,
+      "sha256": "bcbc27e05d5b376b3e891884e1b093bc4fbd0791dc240e4ae91d14d36a4c6cf0",
+      "claimed": "bcbc27e05d5b376b3e891884e1b093bc4fbd0791dc240e4ae91d14d36a4c6cf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\authorship.n3",
+      "bytes": 507,
+      "sha256": "d7a52c431f01edf20c50bd75ce2899df84ebe7d539a0b08b0ceaa722e9b58d1e",
+      "claimed": "d7a52c431f01edf20c50bd75ce2899df84ebe7d539a0b08b0ceaa722e9b58d1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\diagnostics\\axial-duodenal-colonic-planes.json",
+      "bytes": 1362,
+      "sha256": "8e922fff93826642aa175af135f2bf05f71053ba652d90e2096b4dd064273a86",
+      "claimed": "8e922fff93826642aa175af135f2bf05f71053ba652d90e2096b4dd064273a86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\diagnostics\\coronal-pan-intestinal-frame.json",
+      "bytes": 1015,
+      "sha256": "61bf566dab82d62c5efa16510c9a56036f393788f3caad41abd97c905f5d001b",
+      "claimed": "61bf566dab82d62c5efa16510c9a56036f393788f3caad41abd97c905f5d001b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\diagnostics\\midsagittal-anorectal-ampulla.json",
+      "bytes": 1015,
+      "sha256": "0f6ae4cae47560ed908ace892dfff35cd411e33d7f9a25c033cdb8ab08e8efa0",
+      "claimed": "0f6ae4cae47560ed908ace892dfff35cd411e33d7f9a25c033cdb8ab08e8efa0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\element.n3",
+      "bytes": 41506,
+      "sha256": "635d8c29f981c94327c9dfae595dbfeaefb597b74215b4a66e7c70bff9761f0a",
+      "claimed": "635d8c29f981c94327c9dfae595dbfeaefb597b74215b4a66e7c70bff9761f0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\element.q42",
+      "bytes": 9377,
+      "sha256": "16622aa3635937680b20b6446b263c3f2eb961c34889b4f48d33849589bc7d43",
+      "claimed": "16622aa3635937680b20b6446b263c3f2eb961c34889b4f48d33849589bc7d43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\element.shacl.ttl",
+      "bytes": 355,
+      "sha256": "75d7681ac2800eb9773053396d5d9310fa508f65edf9dd1de3b188e7318d7444",
+      "claimed": "75d7681ac2800eb9773053396d5d9310fa508f65edf9dd1de3b188e7318d7444"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\element.shex",
+      "bytes": 211,
+      "sha256": "a6cf4af9c1596ebf8209987d91f6cd2def15170e7df5eecfa1c55131d8816e71",
+      "claimed": "a6cf4af9c1596ebf8209987d91f6cd2def15170e7df5eecfa1c55131d8816e71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\historical\\regional-r2.10d.source",
+      "bytes": 454912,
+      "sha256": "4dd57e9c056199d06f2c99bb9f75d7da5be590543964b7c98fc1c803e66aab4d",
+      "claimed": "4dd57e9c056199d06f2c99bb9f75d7da5be590543964b7c98fc1c803e66aab4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\intestinal-native-sections.svg",
+      "bytes": 102810,
+      "sha256": "9b21f336b93edb32003e7e4bbe972fb7102d212ce4c4fdfc0d1c4b410a02a9b9",
+      "claimed": "9b21f336b93edb32003e7e4bbe972fb7102d212ce4c4fdfc0d1c4b410a02a9b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\intestinal-path-projections.svg",
+      "bytes": 16126,
+      "sha256": "a5b6a00b90a2587d17da2687b6ffbd993bb88e6503605df915a44ad4223e99ff",
+      "claimed": "a5b6a00b90a2587d17da2687b6ffbd993bb88e6503605df915a44ad4223e99ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 696,
+      "sha256": "80faee019155927fc0c5c388818a9c30c177b748a0c57f1a64a5b04f32c67df5",
+      "claimed": "80faee019155927fc0c5c388818a9c30c177b748a0c57f1a64a5b04f32c67df5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\motion\\actuated-anatomical-wall.10d",
+      "bytes": 482816,
+      "sha256": "e9e290b72bb9b4b08ecd2de1a68a0cf8575d4e6edb45f306f5b95b48ab54b569",
+      "claimed": "e9e290b72bb9b4b08ecd2de1a68a0cf8575d4e6edb45f306f5b95b48ab54b569"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\motion\\full-bowel-contraction-rig.10d",
+      "bytes": 1133952,
+      "sha256": "8cb1d07800885e310a648f1092b2a8108b651b64d3169477e3f577aff9885555",
+      "claimed": "8cb1d07800885e310a648f1092b2a8108b651b64d3169477e3f577aff9885555"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\native-section-matrix.json",
+      "bytes": 92379,
+      "sha256": "b642b72e74d34c9aab074e5bc851c0ffd7fbeae30e99e8dad8fe725f6b0a6a12",
+      "claimed": "b642b72e74d34c9aab074e5bc851c0ffd7fbeae30e99e8dad8fe725f6b0a6a12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\ontology-readback.json",
+      "bytes": 2920,
+      "sha256": "f1665a01ed77dfe5994e301f10063be5bef81275a94cb870545315545703da44",
+      "claimed": "f1665a01ed77dfe5994e301f10063be5bef81275a94cb870545315545703da44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 303,
+      "sha256": "372632f0dbd7ff77e185e07db6c75f901366636d5d3efec3b668ea154df1010f",
+      "claimed": "372632f0dbd7ff77e185e07db6c75f901366636d5d3efec3b668ea154df1010f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\anorectal-section-source.10d",
+      "bytes": 228096,
+      "sha256": "4efa7d44d565cd0a76218af5277616491fae1952065d9aafcd6a96d50e07d4cc",
+      "claimed": "4efa7d44d565cd0a76218af5277616491fae1952065d9aafcd6a96d50e07d4cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\anorectal.sdfb",
+      "bytes": 193600,
+      "sha256": "ec99ecf2a4f8777d76e31f8a9329c30503a64587a8c7949c3c9ac497838d9bc1",
+      "claimed": "ec99ecf2a4f8777d76e31f8a9329c30503a64587a8c7949c3c9ac497838d9bc1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\appendix-section-source.10d",
+      "bytes": 139072,
+      "sha256": "7d5fc4c6241e5eb8f1819a7988e8040ce91bb165f8dff910faccf9203dc3f2c5",
+      "claimed": "7d5fc4c6241e5eb8f1819a7988e8040ce91bb165f8dff910faccf9203dc3f2c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\appendix.sdfb",
+      "bytes": 122176,
+      "sha256": "dba17b4e14324b0d79b860b5c7b7d424a544ab158c08b6b1ce1754325a8d66ee",
+      "claimed": "dba17b4e14324b0d79b860b5c7b7d424a544ab158c08b6b1ce1754325a8d66ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\large-section-source.10d",
+      "bytes": 224640,
+      "sha256": "47b9ec36209f735a17a7aa5fd166a0541d0a9ce1c578b293db1e818cca1f1961",
+      "claimed": "47b9ec36209f735a17a7aa5fd166a0541d0a9ce1c578b293db1e818cca1f1961"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\large.sdfb",
+      "bytes": 190144,
+      "sha256": "85f248700f5e64972310b9b3742ad7e54d108c79f1c85b543b5a7fe6d3d1f3ae",
+      "claimed": "85f248700f5e64972310b9b3742ad7e54d108c79f1c85b543b5a7fe6d3d1f3ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\small-section-source.10d",
+      "bytes": 255744,
+      "sha256": "fe31a252bd0d607b5f0d32c76a6f3865a01caded79e572918dc683ce684a9a90",
+      "claimed": "fe31a252bd0d607b5f0d32c76a6f3865a01caded79e572918dc683ce684a9a90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\small.sdfb",
+      "bytes": 221248,
+      "sha256": "caebfcb34f8592411a9397bf1a4ac2f104664c2266e79d2ab3c721b974f8acaa",
+      "claimed": "caebfcb34f8592411a9397bf1a4ac2f104664c2266e79d2ab3c721b974f8acaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\registered\\whole-section-source.10d",
+      "bytes": 793856,
+      "sha256": "d38ec6e4a13c5976b6286e72f0a9f748eecba664a6b6f47fcf6574aa11210877",
+      "claimed": "d38ec6e4a13c5976b6286e72f0a9f748eecba664a6b6f47fcf6574aa11210877"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\sections\\axial-duodenal-colonic-planes.json",
+      "bytes": 1373,
+      "sha256": "d6e127542099b1b3ac03db8790fc6d88070226f75115e74ee58406f888ccaba6",
+      "claimed": "d6e127542099b1b3ac03db8790fc6d88070226f75115e74ee58406f888ccaba6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\sections\\coronal-pan-intestinal-frame-oblique-ascending-colon-72deg.json",
+      "bytes": 1416,
+      "sha256": "b7d92cc68bb5d55809806d4c0db66b6a73d1fa80bfc190cfb8bd2eb15d90a75c",
+      "claimed": "b7d92cc68bb5d55809806d4c0db66b6a73d1fa80bfc190cfb8bd2eb15d90a75c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\sections\\midsagittal-anorectal-ampulla-oblique-rectal-ampulla-76deg.json",
+      "bytes": 1411,
+      "sha256": "9037d610edf71f636754a2d98ea73f567617f66e62a3791a141e54e5a069df0c",
+      "claimed": "9037d610edf71f636754a2d98ea73f567617f66e62a3791a141e54e5a069df0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\semantic-parity.json",
+      "bytes": 16370,
+      "sha256": "71106ad96200c73c6ee8c889b59e373547e24c25c8250415a3b18a711cdde602",
+      "claimed": "71106ad96200c73c6ee8c889b59e373547e24c25c8250415a3b18a711cdde602"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\species.md",
+      "bytes": 1247,
+      "sha256": "14abb0396cb06e6e0a5c50621110ee6aea986dd3b233fcc9ca7a2cefbea37f42",
+      "claimed": "14abb0396cb06e6e0a5c50621110ee6aea986dd3b233fcc9ca7a2cefbea37f42"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\anorectal-registered-cuff.json",
+      "bytes": 83073,
+      "sha256": "806c084d13ad70a0e6732fb620ba90ebca3d9caa4f0ebe35e6565d388c7e5662",
+      "claimed": "806c084d13ad70a0e6732fb620ba90ebca3d9caa4f0ebe35e6565d388c7e5662"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\appendix-mesh-registration.json",
+      "bytes": 993,
+      "sha256": "0b2e1c3298923acb238e5da8d33d9de8b880c23ee62f773553fd24be72253f5e",
+      "claimed": "0b2e1c3298923acb238e5da8d33d9de8b880c23ee62f773553fd24be72253f5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\appendix-registered-signed.json",
+      "bytes": 23764,
+      "sha256": "c80adec94efd6e7ef8f95e6f6ac1f8076aee99412e547217c29b2fd4e8e5b809",
+      "claimed": "c80adec94efd6e7ef8f95e6f6ac1f8076aee99412e547217c29b2fd4e8e5b809"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\independent-cap-centroids.py",
+      "bytes": 11647,
+      "sha256": "b9c8c1108f2d53ee69d0981ebd4ed9f9391c7956ee3fd3b405bc9885485ed8e3",
+      "claimed": "b9c8c1108f2d53ee69d0981ebd4ed9f9391c7956ee3fd3b405bc9885485ed8e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\landmark-motion-measurements.json",
+      "bytes": 58107,
+      "sha256": "cb38053f0b6f79d52fa5cab752bc7a73aa720d2a63bd7ae1294ad0c31c911ed6",
+      "claimed": "cb38053f0b6f79d52fa5cab752bc7a73aa720d2a63bd7ae1294ad0c31c911ed6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\large-registered-cuff.json",
+      "bytes": 84419,
+      "sha256": "bea953932240f38c1fbe7322510ed04c81379dc26ffee90bdda9b16dcbe714bb",
+      "claimed": "bea953932240f38c1fbe7322510ed04c81379dc26ffee90bdda9b16dcbe714bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\motion-replay.json",
+      "bytes": 2128,
+      "sha256": "55058896012b5ef00476ca68015139069cbd4c385e3db8b3290e2b52cf10bdd8",
+      "claimed": "55058896012b5ef00476ca68015139069cbd4c385e3db8b3290e2b52cf10bdd8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\native-field-alias-diagnostic.json",
+      "bytes": 982393,
+      "sha256": "79a8ef74a7366530b454f6dccea69f39627fa96bc6602ee5b5ae02b77730e6f7",
+      "claimed": "79a8ef74a7366530b454f6dccea69f39627fa96bc6602ee5b5ae02b77730e6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\physical-continuity.json",
+      "bytes": 701771,
+      "sha256": "5141725d721a3cd1b2c34e3aad27335117ee10e5dce981d3f34699fb66483094",
+      "claimed": "5141725d721a3cd1b2c34e3aad27335117ee10e5dce981d3f34699fb66483094"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\physical-topology.json",
+      "bytes": 1118,
+      "sha256": "5f949d53977d4535a16dae1a18e12bee5e1c2efd0a7390904c1c839f4b2d17e2",
+      "claimed": "5f949d53977d4535a16dae1a18e12bee5e1c2efd0a7390904c1c839f4b2d17e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\regional-signed-14-edge.json",
+      "bytes": 49066,
+      "sha256": "a257c9ae6961f716eb7b3fb4a61a1d628bd1d6864dd06293fac8cfb3eaf0c4c9",
+      "claimed": "a257c9ae6961f716eb7b3fb4a61a1d628bd1d6864dd06293fac8cfb3eaf0c4c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\shape.json",
+      "bytes": 198551,
+      "sha256": "ff91537cb5fe60ff57cbc300c5aeb09934adaf4b5b908276de2f927e01d5d6d3",
+      "claimed": "ff91537cb5fe60ff57cbc300c5aeb09934adaf4b5b908276de2f927e01d5d6d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\signed-14-edge-continuity.json",
+      "bytes": 290290,
+      "sha256": "345baa2e14ada05f865dfd9975bd27704c1d86343e462d99bca080cf0792f9d3",
+      "claimed": "345baa2e14ada05f865dfd9975bd27704c1d86343e462d99bca080cf0792f9d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\export\\verification\\small-registered-cuff.json",
+      "bytes": 60579,
+      "sha256": "e4f2b31b8cac196843917071fd3b00829860e79e69ca1448b81feb6ce1fc72ac",
+      "claimed": "e4f2b31b8cac196843917071fd3b00829860e79e69ca1448b81feb6ce1fc72ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\intestinal-native-sections.svg",
+      "bytes": 102810,
+      "sha256": "9b21f336b93edb32003e7e4bbe972fb7102d212ce4c4fdfc0d1c4b410a02a9b9",
+      "claimed": "9b21f336b93edb32003e7e4bbe972fb7102d212ce4c4fdfc0d1c4b410a02a9b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\intestinal-path-projections.svg",
+      "bytes": 16126,
+      "sha256": "a5b6a00b90a2587d17da2687b6ffbd993bb88e6503605df915a44ad4223e99ff",
+      "claimed": "a5b6a00b90a2587d17da2687b6ffbd993bb88e6503605df915a44ad4223e99ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\manifest.q42.yaml",
+      "bytes": 696,
+      "sha256": "80faee019155927fc0c5c388818a9c30c177b748a0c57f1a64a5b04f32c67df5",
+      "claimed": "80faee019155927fc0c5c388818a9c30c177b748a0c57f1a64a5b04f32c67df5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\model-validation.json",
+      "bytes": 5197,
+      "sha256": "fbcc65369b63f63eeeb7d55da028fee13da03eb2b95c236214a92b4d7fcc4969",
+      "claimed": "fbcc65369b63f63eeeb7d55da028fee13da03eb2b95c236214a92b4d7fcc4969"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\native-section-matrix.json",
+      "bytes": 92379,
+      "sha256": "b642b72e74d34c9aab074e5bc851c0ffd7fbeae30e99e8dad8fe725f6b0a6a12",
+      "claimed": "b642b72e74d34c9aab074e5bc851c0ffd7fbeae30e99e8dad8fe725f6b0a6a12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\native-verification.json",
+      "bytes": 17539,
+      "sha256": "171a2c241b5c494b9537ee87d6d78d26e9b9c36cd4b4586e481be0bdf519eb03",
+      "claimed": "171a2c241b5c494b9537ee87d6d78d26e9b9c36cd4b4586e481be0bdf519eb03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\ontology-readback.json",
+      "bytes": 2920,
+      "sha256": "f1665a01ed77dfe5994e301f10063be5bef81275a94cb870545315545703da44",
+      "claimed": "f1665a01ed77dfe5994e301f10063be5bef81275a94cb870545315545703da44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\partonomy-rules.n3",
+      "bytes": 303,
+      "sha256": "372632f0dbd7ff77e185e07db6c75f901366636d5d3efec3b668ea154df1010f",
+      "claimed": "372632f0dbd7ff77e185e07db6c75f901366636d5d3efec3b668ea154df1010f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 522215,
+      "sha256": "5dba838c3b8d64932b5e379bfd0ccd9a41982e003a090857d61c273f9f081378",
+      "claimed": "5dba838c3b8d64932b5e379bfd0ccd9a41982e003a090857d61c273f9f081378"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\preview\\index.html",
+      "bytes": 1884689,
+      "sha256": "0dfde1ff642e703fec2c6e07680d6958c842deb86182efc399f58876f91401eb",
+      "claimed": "0dfde1ff642e703fec2c6e07680d6958c842deb86182efc399f58876f91401eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\preview\\review-receipt.json",
+      "bytes": 4055,
+      "sha256": "6d1019645af2ea921dbf58613627e467bf09616da59995398763feb780e1759a",
+      "claimed": "6d1019645af2ea921dbf58613627e467bf09616da59995398763feb780e1759a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 333749,
+      "sha256": "aa3d017cf34033236e5f711bcf1a8924fb2d4e980bea7e091612d617dfbd6658",
+      "claimed": "aa3d017cf34033236e5f711bcf1a8924fb2d4e980bea7e091612d617dfbd6658"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 540153,
+      "sha256": "9d836cee5d1359ee32a741a3b01e8d509d0d7a0c0c51c55656ef6aa5b1c4cf34",
+      "claimed": "9d836cee5d1359ee32a741a3b01e8d509d0d7a0c0c51c55656ef6aa5b1c4cf34"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\preview.log",
+      "bytes": 122,
+      "sha256": "11ab4a82c3cfce88697ab690cf40d9a8a4d9de842983fa1990f4f4f9454bdafa",
+      "claimed": "11ab4a82c3cfce88697ab690cf40d9a8a4d9de842983fa1990f4f4f9454bdafa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\produce.log",
+      "bytes": 435,
+      "sha256": "85b2fb214a5b92b34645a9b858714d95d1a37e9a06c3ee843f9ca566cf2ae3aa",
+      "claimed": "85b2fb214a5b92b34645a9b858714d95d1a37e9a06c3ee843f9ca566cf2ae3aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\reopen.log",
+      "bytes": 449,
+      "sha256": "effb238888bae8c42546d1eca238926d704ff5058aa6c89a7f8e55ff4c0729f1",
+      "claimed": "effb238888bae8c42546d1eca238926d704ff5058aa6c89a7f8e55ff4c0729f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\semantic-parity.json",
+      "bytes": 16370,
+      "sha256": "71106ad96200c73c6ee8c889b59e373547e24c25c8250415a3b18a711cdde602",
+      "claimed": "71106ad96200c73c6ee8c889b59e373547e24c25c8250415a3b18a711cdde602"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\source.vibe",
+      "bytes": 4572,
+      "sha256": "b8b129784a6a8efa0e22a27ef4f95de68a7abff6de6835e48184c1f455a0d129",
+      "claimed": "b8b129784a6a8efa0e22a27ef4f95de68a7abff6de6835e48184c1f455a0d129"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\species.md",
+      "bytes": 1247,
+      "sha256": "14abb0396cb06e6e0a5c50621110ee6aea986dd3b233fcc9ca7a2cefbea37f42",
+      "claimed": "14abb0396cb06e6e0a5c50621110ee6aea986dd3b233fcc9ca7a2cefbea37f42"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.hmc",
+      "bytes": 17636196,
+      "sha256": "69bc44ed474022f67ede826a8fe595064db5a41766b609552b8514a11b529de1",
+      "claimed": "69bc44ed474022f67ede826a8fe595064db5a41766b609552b8514a11b529de1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\verify.log",
+      "bytes": 4587,
+      "sha256": "bedbee90fdd777cebef0433774ea366c8dc36f127e59b5d5b24712eeb126bf4c",
+      "claimed": "bedbee90fdd777cebef0433774ea366c8dc36f127e59b5d5b24712eeb126bf4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\package.py",
+      "bytes": 22295,
+      "sha256": "64977680870878cf2ecae5adc03cd29434d8dbab0641eee89f7bdc14b65d6de6",
+      "claimed": "64977680870878cf2ecae5adc03cd29434d8dbab0641eee89f7bdc14b65d6de6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\selection.json",
+      "bytes": 17915,
+      "sha256": "eee5291f3b0ace22cf347ce3cf08d25f4f3b5a53ee6adee80e42125f8f2e7941",
+      "claimed": "eee5291f3b0ace22cf347ce3cf08d25f4f3b5a53ee6adee80e42125f8f2e7941"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\shape.cjs",
+      "bytes": 13237,
+      "sha256": "c88a51bd920e660e462391dd7a63f1853d2e80f275b3e741136af4d3ae2f896c",
+      "claimed": "c88a51bd920e660e462391dd7a63f1853d2e80f275b3e741136af4d3ae2f896c"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\local-sections-trial\\sections.hmc",
+      "bytes": 745581,
+      "sha256": "28bd48a117d3f583c04c5f09a2b12b7b3cc54b327d14efd37bbadeb622288dea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\motion\\bowel-motion.hmc",
+      "bytes": 1710199,
+      "sha256": "ff88085f0921d4969f261e699d491516ccf5cc431ed3b7fc7272f63319f024f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\native-sections\\sections.hmc",
+      "bytes": 1558573,
+      "sha256": "f244b7e85443b1259a22693e76542fbc9169d101654a93563e1b0494ca1914cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\whole\\native-field\\native-field.hmc",
+      "bytes": 2436542,
+      "sha256": "e5514ac8d1372956577b91ef386b4bcfdfb15a82fe83b0ce9bdae9f0e1d2179c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\small\\native-field\\native-field.hmc",
+      "bytes": 535007,
+      "sha256": "8d81baa453675fb307ec2d7f6562526fcafbbb9b7d0430de12ade1137add489d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\large\\native-field\\native-field.hmc",
+      "bytes": 469466,
+      "sha256": "7ad852de8e17cfc2574977c30780e28315261bc839c5582d7c199b0a889e3559"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\appendix\\native-field\\native-field.hmc",
+      "bytes": 297457,
+      "sha256": "2819d1594abc615f650158724dbb99a874cd2a31e571d539862db8d2d7a4d396"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\anorectal\\native-field\\native-field.hmc",
+      "bytes": 477680,
+      "sha256": "08e91a8571bd21fa3ab55cdfe5c215eb37154d5e79354b8aa94cc4a9a92915f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.10d",
+      "bytes": 808448,
+      "sha256": "fbc1c1e38df949d856fbf637e0bf46588b776efd72bc02dcdfc1b12e87018e6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\motion\\actuated-anatomical-wall.10d",
+      "bytes": 482816,
+      "sha256": "e9e290b72bb9b4b08ecd2de1a68a0cf8575d4e6edb45f306f5b95b48ab54b569"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\motion\\full-bowel-contraction-rig.10d",
+      "bytes": 1133952,
+      "sha256": "8cb1d07800885e310a648f1092b2a8108b651b64d3169477e3f577aff9885555"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\registered\\anorectal-section-source.10d",
+      "bytes": 228096,
+      "sha256": "4efa7d44d565cd0a76218af5277616491fae1952065d9aafcd6a96d50e07d4cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\registered\\appendix-section-source.10d",
+      "bytes": 139072,
+      "sha256": "7d5fc4c6241e5eb8f1819a7988e8040ce91bb165f8dff910faccf9203dc3f2c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\registered\\large-section-source.10d",
+      "bytes": 224640,
+      "sha256": "47b9ec36209f735a17a7aa5fd166a0541d0a9ce1c578b293db1e818cca1f1961"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\registered\\small-section-source.10d",
+      "bytes": 255744,
+      "sha256": "fe31a252bd0d607b5f0d32c76a6f3865a01caded79e572918dc683ce684a9a90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\registered\\whole-section-source.10d",
+      "bytes": 793856,
+      "sha256": "d38ec6e4a13c5976b6286e72f0a9f748eecba664a6b6f47fcf6574aa11210877"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\whole\\native\\whole-archetype.10d",
+      "bytes": 482816,
+      "sha256": "5c44030336c96efd2825aaccdeb2a118c3ab79356aa89479330d3c4eaec7fb6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\whole\\native-field\\export\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.10d",
+      "bytes": 808448,
+      "sha256": "fbc1c1e38df949d856fbf637e0bf46588b776efd72bc02dcdfc1b12e87018e6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\whole\\native-field\\export\\whole-section-source.10d",
+      "bytes": 793856,
+      "sha256": "d38ec6e4a13c5976b6286e72f0a9f748eecba664a6b6f47fcf6574aa11210877"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\small\\native\\small-archetype.10d",
+      "bytes": 34496,
+      "sha256": "970c6193eed583b128bc5004e83e0b4c1f0fcab357487b9f14776782b6fecdd5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\small\\native-field\\export\\small-section-source.10d",
+      "bytes": 255744,
+      "sha256": "fe31a252bd0d607b5f0d32c76a6f3865a01caded79e572918dc683ce684a9a90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\motion\\export\\full-bowel-contraction-rig.10d",
+      "bytes": 1133952,
+      "sha256": "8cb1d07800885e310a648f1092b2a8108b651b64d3169477e3f577aff9885555"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\large\\native\\large-archetype.10d",
+      "bytes": 34496,
+      "sha256": "49e5f75244982b9b4aadaf273d09941e7a76e18992e6e1a2be12cf727a1bc80f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\large\\native-field\\export\\large-section-source.10d",
+      "bytes": 224640,
+      "sha256": "47b9ec36209f735a17a7aa5fd166a0541d0a9ce1c578b293db1e818cca1f1961"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\appendix\\native\\appendix-archetype.10d",
+      "bytes": 16896,
+      "sha256": "408d60a9237a2122be1abf832ed2c13642081fe92fc2ecd59277f234699b569f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\appendix\\native-field\\export\\appendix-section-source.10d",
+      "bytes": 139072,
+      "sha256": "7d5fc4c6241e5eb8f1819a7988e8040ce91bb165f8dff910faccf9203dc3f2c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\anorectal\\native\\anorectal-archetype.10d",
+      "bytes": 34496,
+      "sha256": "f37710fda7e98cae8c46785b26c807c72fe6b55c826cc00ba58a2ef7bc05c72c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\anorectal\\native-field\\export\\anorectal-section-source.10d",
+      "bytes": 228096,
+      "sha256": "4efa7d44d565cd0a76218af5277616491fae1952065d9aafcd6a96d50e07d4cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\actuated\\native\\actuated-archetype.10d",
+      "bytes": 482816,
+      "sha256": "e9e290b72bb9b4b08ecd2de1a68a0cf8575d4e6edb45f306f5b95b48ab54b569"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-c\\whole\\native\\whole-archetype.10d",
+      "bytes": 482816,
+      "sha256": "afc5fc6e200106c83d37ea790faedc75811b1faa760d62d3b2c5e1c97bf8be0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-b\\whole\\native\\whole-archetype.10d",
+      "bytes": 479552,
+      "sha256": "7563d97ced6d04e2a85097ce4fc20b2aae97c4349860d0567633fa35f670d5dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-a\\whole\\native\\whole-archetype.10d",
+      "bytes": 485184,
+      "sha256": "d16e81f9fb920256034dc2f923c52678809c8dc4515afea47bc7b9ea1c5a9adf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2.q42",
+      "bytes": 10187,
+      "sha256": "de337872d4d148437ed289f471e6e72a57f478b3c04b092a746794d63a3f0957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\element.q42",
+      "bytes": 9377,
+      "sha256": "16622aa3635937680b20b6446b263c3f2eb961c34889b4f48d33849589bc7d43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\diagnostics\\midsagittal-anorectal-ampulla.json",
+      "bytes": 1015,
+      "sha256": "0f6ae4cae47560ed908ace892dfff35cd411e33d7f9a25c033cdb8ab08e8efa0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\sections\\midsagittal-anorectal-ampulla-oblique-rectal-ampulla-76deg.json",
+      "bytes": 1411,
+      "sha256": "9037d610edf71f636754a2d98ea73f567617f66e62a3791a141e54e5a069df0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\native-sections\\export\\diagnostics\\midsagittal-anorectal-ampulla.json",
+      "bytes": 1015,
+      "sha256": "0f6ae4cae47560ed908ace892dfff35cd411e33d7f9a25c033cdb8ab08e8efa0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\native-sections\\export\\sections\\midsagittal-anorectal-ampulla-oblique-rectal-ampulla-76deg.json",
+      "bytes": 1411,
+      "sha256": "9037d610edf71f636754a2d98ea73f567617f66e62a3791a141e54e5a069df0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\local-sections-trial\\export\\sections\\midsagittal-anorectal-ampulla-oblique-rectal-ampulla-76deg.json",
+      "bytes": 1411,
+      "sha256": "9037d610edf71f636754a2d98ea73f567617f66e62a3791a141e54e5a069df0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\diagnostics\\coronal-pan-intestinal-frame.json",
+      "bytes": 1015,
+      "sha256": "61bf566dab82d62c5efa16510c9a56036f393788f3caad41abd97c905f5d001b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\canonical\\strict\\export\\sections\\coronal-pan-intestinal-frame-oblique-ascending-colon-72deg.json",
+      "bytes": 1416,
+      "sha256": "b7d92cc68bb5d55809806d4c0db66b6a73d1fa80bfc190cfb8bd2eb15d90a75c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\native-sections\\export\\diagnostics\\coronal-pan-intestinal-frame.json",
+      "bytes": 1015,
+      "sha256": "61bf566dab82d62c5efa16510c9a56036f393788f3caad41abd97c905f5d001b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\native-sections\\export\\sections\\coronal-pan-intestinal-frame-oblique-ascending-colon-72deg.json",
+      "bytes": 1416,
+      "sha256": "b7d92cc68bb5d55809806d4c0db66b6a73d1fa80bfc190cfb8bd2eb15d90a75c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-full-bowel-tract-r3\\attempt-d\\local-sections-trial\\export\\sections\\coronal-pan-intestinal-frame-oblique-ascending-colon-72deg.json",
+      "bytes": 1416,
+      "sha256": "b7d92cc68bb5d55809806d4c0db66b6a73d1fa80bfc190cfb8bd2eb15d90a75c"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
